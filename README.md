@@ -55,4 +55,4 @@ curl --proxytunnel -k --proxy 'http://xxx.xxx.xxx.xxx:xxxx' -o - http://ip-api.c
     ```
 
 
-[![Proxy service provider with 2M+ residential proxies](https://dashboard.iproyal.com/img/b/728_5.jpg)](https://hideip.me/en/privateproxies)
+[![Cloud Web Hosting Provider with a Wide Range of Services](http://50na50.net/src/img/rekl/zomro.webp)](https://hideip.me/vps)
