@@ -56,3 +56,4 @@ curl --proxytunnel -k --proxy 'http://xxx.xxx.xxx.xxx:xxxx' -o - http://ip-api.c
 
 
 [![Cloud Web Hosting Provider with a Wide Range of Services](http://50na50.net/src/img/rekl/zomro.webp)](https://hideip.me/vps)
+http://66.252.54.34:80
