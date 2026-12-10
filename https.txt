@@ -23,8 +23,6 @@
 138.199.35.195:9002:United States
 138.199.35.199:9002:United States
 138.199.35.217:9002:United States
-103.62.50.130:443:Australia
-103.62.50.130:9443:Australia
 51.79.173.71:443:Singapore
 138.199.35.207:9002:United States
 138.199.35.220:9002:United States
@@ -50,6 +48,7 @@
 23.106.249.52:2569:Singapore
 89.111.31.249:443:Latvia
 185.219.157.125:443:Latvia
+117.82.138.100:1080:China
 193.176.84.34:9002:Romania
 193.176.84.20:9002:Romania
 193.176.84.36:9002:Romania
@@ -89,13 +88,13 @@
 52.142.253.29:443:The Netherlands
 89.124.11.9:443:Lithuania
 94.246.130.82:443:Poland
-79.188.239.47:8443:Poland
 79.188.239.40:8443:Poland
 193.77.81.97:443:Slovenia
 138.197.69.103:443:United States
 35.187.237.178:443:Singapore
 34.93.103.38:443:India
 79.188.239.45:8443:Poland
+79.188.239.42:8443:Poland
 3.92.137.124:443:United States
 93.115.26.111:443:Lithuania
 45.79.220.116:443:United States
@@ -113,6 +112,7 @@
 161.35.159.29:443:The Netherlands
 79.188.239.46:8443:Poland
 103.104.73.130:443:India
+92.242.41.77:443:Russia
 104.236.205.59:443:United States
 129.151.38.112:443:Brazil
 66.70.143.16:443:Canada
@@ -130,6 +130,7 @@
 195.181.220.235:443:Czechia
 79.188.239.43:8443:Poland
 77.81.71.62:443:Romania
+79.188.239.44:8443:Poland
 46.229.114.132:40000:Czechia
 45.9.61.18:443:Germany
 196.21.61.67:443:South Africa
@@ -140,7 +141,6 @@
 5.178.98.214:443:India
 192.95.37.111:443:Canada
 159.203.22.247:443:Canada
-41.205.129.179:443:Namibia
 74.208.228.10:443:United States
 20.94.247.224:443:United States
 89.124.11.7:443:Lithuania
@@ -160,6 +160,7 @@
 24.142.229.178:8090:United States
 198.100.153.39:443:Canada
 198.40.90.50:443:Germany
+196.21.187.115:443:South Africa
 210.89.42.108:443:India
 209.148.53.153:8090:United States
 15.235.104.61:443:Canada
@@ -187,6 +188,7 @@
 4.240.88.77:443:India
 24.225.10.211:443:United States
 185.206.32.72:443:Kazakhstan
+31.172.173.58:443:France
 40.71.58.75:443:United States
 71.43.26.234:443:United States
 45.131.254.246:443:Switzerland
@@ -234,7 +236,6 @@
 207.244.89.162:3172:United States
 89.124.8.82:443:Lithuania
 51.75.66.56:3128:Germany
-95.153.31.66:9443:Estonia
 150.230.51.152:443:Saudi Arabia
 158.173.154.1:9002:Germany
 158.173.154.3:9002:Germany
@@ -251,10 +252,10 @@
 38.55.192.122:443:United States
 45.154.87.153:443:The Netherlands
 51.161.54.150:443:Canada
-84.233.195.46:443:Germany
 82.98.66.111:443:Germany
 154.26.138.78:443:Singapore
 89.111.31.247:443:Latvia
+164.160.240.37:443:Ghana
 94.102.226.59:443:Montenegro
 120.138.21.80:443:New Zealand
 62.90.77.30:443:Israel
@@ -263,6 +264,7 @@
 141.105.83.68:443:Lebanon
 156.38.64.51:443:Togo
 38.28.193.47:443:United States
+23.189.168.162:443:United States
 38.28.193.71:443:United States
 38.28.193.42:443:United States
 38.28.193.6:443:United States
@@ -284,6 +286,7 @@
 79.137.85.144:443:France
 213.96.140.33:443:Spain
 15.160.108.18:443:Italy
+185.163.110.194:443:Romania
 129.153.93.183:443:United States
 221.126.247.53:22:Hong Kong
 154.26.139.27:443:Singapore
@@ -292,9 +295,7 @@
 217.92.132.233:443:Germany
 84.235.228.156:443:France
 5.22.212.106:443:Germany
-23.82.138.29:9443:United States
 80.24.34.107:8090:Spain
-103.108.95.226:9443:Australia
 138.118.81.189:443:Costa Rica
 138.199.35.196:9002:United States
 38.28.193.39:443:United States
@@ -302,7 +303,6 @@
 192.154.227.13:3001:United States
 188.42.46.2:443:Luxembourg
 14.137.237.91:443:Japan
-84.233.195.46:9443:Germany
 172.64.68.89:443:Romania
 172.64.69.89:443:Romania
 154.26.137.244:443:Singapore
@@ -327,6 +327,7 @@
 89.124.8.83:443:Lithuania
 65.0.68.234:443:India
 193.201.185.63:443:Hungary
+185.163.110.194:9443:Romania
 38.28.185.134:443:United States
 38.28.185.166:443:United States
 38.28.185.247:443:United States
@@ -336,8 +337,7 @@
 38.28.185.222:443:United States
 14.225.71.128:443:Vietnam
 193.32.2.11:443:The Netherlands
-178.219.43.226:443:Russia
-169.150.199.1:443:Romania
+13.232.233.63:443:India
 198.200.57.153:443:United States
 13.235.75.49:443:India
 45.128.27.169:443:The Netherlands
@@ -354,7 +354,7 @@
 38.28.185.196:443:United States
 23.106.56.43:19881:United Kingdom
 138.199.35.210:9002:United States
-169.150.199.1:9443:Romania
+194.0.213.154:443:United States
 38.28.185.178:443:United States
 38.28.185.208:443:United States
 38.28.185.143:443:United States
@@ -366,14 +366,13 @@
 3.239.124.130:443:United States
 82.197.70.35:443:Singapore
 152.70.50.62:443:The Netherlands
+185.216.32.226:443:Bulgaria
 43.160.239.37:443:Singapore
 52.66.121.218:443:India
-188.245.215.91:443:Germany
 66.42.59.169:8888:Singapore
 162.191.139.40:8443:United States
 38.28.185.130:443:United States
 134.65.17.77:443:Brazil
-133.18.200.207:343:Japan
 54.207.141.34:443:Brazil
 3.91.112.102:443:United States
 193.49.168.97:443:France
@@ -397,25 +396,21 @@
 198.2.214.3:443:United States
 89.111.28.74:443:Latvia
 168.167.220.27:443:Botswana
-95.153.31.66:443:Estonia
 168.205.255.238:443:Brazil
 83.103.36.213:443:Italy
 190.113.112.147:443:Costa Rica
 193.226.205.54:443:Hungary
+185.216.32.226:9443:Bulgaria
 92.119.176.4:443:United Kingdom
 86.107.178.104:443:The Netherlands
+23.189.168.162:9443:United States
 92.119.176.5:443:United Kingdom
 172.201.221.190:443:The Netherlands
 92.119.176.6:443:United Kingdom
 92.119.176.3:443:United Kingdom
-204.48.31.203:443:United States
+194.0.213.154:9443:United States
 2.228.224.4:443:Italy
 207.5.30.9:443:United States
-213.177.229.161:443:Germany
-213.177.229.161:9443:Germany
-2.56.188.242:443:United States
-37.221.113.130:443:United Kingdom
-212.102.63.92:443:United Kingdom
 103.86.117.202:443:Indonesia
 116.254.118.180:443:Indonesia
 103.86.116.118:443:Indonesia
@@ -424,8 +419,6 @@
 77.238.226.173:5995:The Netherlands
 91.193.106.60:443:France
 147.45.125.160:443:United States
-212.102.63.92:9443:United Kingdom
-37.221.113.130:9443:United Kingdom
 45.154.87.153:1443:The Netherlands
 118.184.157.67:4443:China
 168.167.220.28:443:Botswana
@@ -440,7 +433,7 @@
 137.175.22.40:443:United States
 137.175.22.87:443:United States
 137.175.22.16:443:United States
-185.216.35.130:9443:Czechia
+140.238.205.29:443:Australia
 45.128.27.169:1443:The Netherlands
 46.17.91.18:3000:United Kingdom
 46.17.91.114:3000:United Kingdom
@@ -461,7 +454,6 @@
 154.72.198.149:443:Uganda
 82.66.235.221:443:France
 83.211.198.117:443:Italy
-185.216.35.130:443:Czechia
 54.37.72.89:443:Germany
 45.136.230.174:1443:The Netherlands
 185.44.107.166:443:Germany
@@ -501,31 +493,26 @@
 156.232.13.24:8088:Seychelles
 212.38.166.169:443:United Kingdom
 18.102.167.172:443:Italy
-188.77.69.184:443:Spain
 147.224.43.246:443:United States
 43.153.104.3:443:United States
-208.72.4.50:443:Canada
 148.153.56.51:443:United States
 193.25.2.239:443:Poland
-135.106.161.7:443:Russia
 172.191.23.249:443:United States
+183.179.162.50:443:Hong Kong
 123.108.164.103:443:South Korea
-147.90.45.116:9443:United States
-147.90.45.140:9443:United States
 20.244.49.196:443:India
+64.31.39.228:443:Germany
 85.209.157.181:8443:United States
 35.154.191.236:443:India
 64.31.39.226:443:Germany
 46.224.17.220:8443:Germany
 130.17.13.234:8443:Germany
 152.230.28.131:8081:Chile
-185.82.92.225:443:Lithuania
 3.224.225.34:443:United States
 208.66.248.70:443:Canada
-185.82.92.225:9443:Lithuania
+67.214.181.50:443:United States
 205.186.138.13:443:United States
 20.19.38.176:443:France
-205.178.186.63:8447:United States
 38.28.185.148:443:United States
 38.28.185.229:443:United States
 38.28.185.142:443:United States
@@ -534,6 +521,8 @@
 38.28.185.139:443:United States
 38.28.185.153:443:United States
 38.28.185.157:443:United States
+67.214.181.50:9443:United States
+66.163.119.84:443:Italy
 18.139.84.28:443:Singapore
 63.181.33.254:443:Germany
 84.234.96.28:443:Romania
@@ -541,16 +530,15 @@
 184.168.123.21:443:Singapore
 202.85.53.25:443:Hong Kong
 193.233.75.115:443:Germany
-4.227.178.164:443:United States
 151.242.183.28:443:Hong Kong
 70.91.247.164:8443:United States
-15.217.214.40:9188:The Netherlands
+15.217.214.40:9188:Hungary
 147.210.214.62:443:France
 205.185.125.136:8888:United States
 201.55.8.55:443:Brazil
 79.76.126.155:49666:Germany
+193.137.38.135:443:Portugal
 147.210.214.60:443:France
-35.183.29.62:33693:The Netherlands
 4.188.2.252:443:India
 38.28.185.144:443:United States
 172.184.160.15:8443:United States
@@ -567,20 +555,20 @@
 34.101.186.84:443:Indonesia
 38.28.185.244:443:United States
 58.26.247.226:443:Malaysia
-91.246.116.84:443:Russia
 206.188.205.5:8443:United States
+207.204.53.23:8443:United States
+195.46.187.216:443:The Netherlands
 23.153.24.11:443:United States
-56.112.93.245:48289:The Netherlands
+56.112.93.245:48289:Switzerland
 35.154.136.146:443:India
 104.36.250.217:443:United States
 155.138.145.11:443:Canada
 94.23.84.132:443:France
 199.247.19.192:443:Germany
-43.198.78.37:51927:The Netherlands
+205.178.136.242:8443:United States
 137.175.22.49:443:United States
 137.175.22.44:443:United States
 137.175.22.46:443:United States
-149.22.91.129:9443:Italy
 103.24.13.33:443:Indonesia
 142.0.139.113:443:United States
 142.0.139.121:443:United States
@@ -595,9 +583,7 @@
 46.246.39.246:443:Sweden
 149.28.114.68:443:United States
 149.28.143.99:443:Singapore
-51.85.44.162:2904:The Netherlands
 54.157.89.139:443:United States
-205.178.136.32:8447:United States
 94.183.162.84:443:Germany
 18.175.113.211:443:United Kingdom
 137.175.22.65:443:United States
@@ -614,10 +600,8 @@
 193.176.84.8:9002:Romania
 193.176.84.4:9002:Romania
 85.232.185.5:443:Hong Kong
-170.80.111.178:9443:Guatemala
 129.226.56.50:8888:Hong Kong
 154.222.21.41:10240:Seychelles
-206.188.212.132:8443:United States
 136.243.40.184:443:Germany
 136.243.255.55:443:Germany
 37.16.74.237:8443:The Netherlands
@@ -632,7 +616,6 @@
 144.76.100.48:443:Germany
 141.94.16.250:443:France
 80.211.213.46:3129:Czechia
-62.93.176.78:443:United States
 66.135.172.202:443:United States
 172.207.56.122:443:Japan
 82.202.156.180:443:Finland
@@ -642,138 +625,100 @@
 156.240.1.131:443:Seychelles
 35.179.34.132:443:United Kingdom
 47.149.9.211:443:United States
-47.243.181.85:42533:Taiwan
 45.91.210.78:1443:The Netherlands
-56.228.13.15:4443:Germany
-45.142.141.5:8443:The Netherlands
+45.142.141.5:8443:Germany
 51.158.243.91:443:The Netherlands
-63.180.203.233:50192:Germany
 63.180.250.201:443:Germany
 35.183.29.62:38717:Germany
-13.208.246.143:25913:The Netherlands
 88.198.122.50:8443:Germany
 31.77.174.111:443:United States
 144.126.241.24:443:Singapore
 18.175.170.244:3311:The Netherlands
 206.81.29.40:443:Germany
-78.12.136.220:48942:France
-62.93.176.78:9443:United States
 38.28.185.194:443:United States
 38.28.185.202:443:United States
 38.28.185.221:443:United States
 38.28.185.220:443:United States
 185.254.199.113:443:The Netherlands
 191.101.179.131:2443:South Africa
-18.217.248.118:31582:United States
+18.217.248.118:31582:Germany
 88.210.11.158:9443:The Netherlands
-18.144.86.139:16347:Germany
-191.101.179.131:4443:China
-52.214.92.206:16385:The Netherlands
 154.26.139.24:443:Singapore
 3.113.38.132:443:Japan
-43.207.113.167:16931:Germany
 129.146.163.237:8443:United States
-15.223.187.219:28498:Italy
 31.77.157.210:443:The Netherlands
 185.219.159.110:443:Latvia
 185.219.159.107:443:Latvia
 185.219.159.133:443:Latvia
 185.219.159.109:443:Latvia
-149.22.91.129:443:Italy
 185.219.159.102:443:Latvia
+166.141.204.129:9443:United States
 3.97.6.83:443:Canada
 74.241.130.174:443:Sweden
-52.195.147.51:42500:The Netherlands
 188.214.107.108:9443:Germany
 45.91.210.78:443:The Netherlands
-205.178.137.211:8443:United States
-18.142.95.213:17981:Switzerland
-51.94.221.175:18381:The Netherlands
+130.61.177.252:443:Germany
+205.178.136.154:8447:United States
+69.161.223.124:8447:United States
 161.248.65.133:443:India
 140.238.207.23:443:Australia
 154.26.137.225:443:Singapore
 161.248.64.25:443:India
 35.178.153.137:443:United Kingdom
-135.136.39.194:9443:Switzerland
 47.254.229.162:443:Malaysia
+138.66.66.229:443:Italy
+138.108.28.48:443:United States
+138.66.66.225:443:Italy
 138.66.66.136:443:Italy
-82.137.178.74:443:Russia
 138.66.65.52:443:Italy
 206.188.208.101:8443:United States
 205.178.136.154:8443:United States
 18.144.86.139:8818:United States
 77.90.188.177:443:Poland
-34.229.190.39:10240:France
-132.145.156.67:443:United States
-47.129.130.0:8686:France
+34.229.190.39:10240:The Netherlands
 212.227.236.57:32768:United States
 195.231.110.164:8448:Italy
-98.94.14.234:5833:The Netherlands
-18.163.182.106:3129:The Netherlands
-15.232.45.244:14835:The Netherlands
 16.51.53.116:20618:The Netherlands
-205.178.137.84:8447:United States
-205.178.144.150:8447:United States
+205.178.144.247:8443:United States
 100.21.71.191:443:United States
 45.33.55.200:443:United States
-15.217.214.40:6925:The Netherlands
-43.207.113.167:15810:The Netherlands
 64.31.39.248:443:Germany
-205.178.136.74:8443:United States
-35.43.246.3:3129:France
-16.51.5.77:32266:Germany
 35.78.47.215:443:Japan
-18.61.230.250:12556:The Netherlands
-69.161.222.40:8447:United States
+205.178.136.249:8443:United States
 51.15.185.53:443:France
-205.178.186.104:8443:United States
-135.136.39.194:443:Switzerland
 51.15.24.45:443:The Netherlands
 195.231.110.164:443:Italy
-35.183.78.223:27193:Germany
-205.178.186.112:8447:United States
-3.231.160.150:24680:The Netherlands
+35.183.78.223:27193:United States
+195.151.12.102:40000:Russia
 52.195.147.51:45529:The Netherlands
 108.165.176.110:8443:United States
 129.146.187.26:8443:United States
 52.195.147.51:46389:The Netherlands
 192.236.244.199:8443:United States
 54.190.171.30:443:United States
-40.192.70.191:34458:Germany
+40.192.70.191:34458:The Netherlands
 44.212.153.203:443:United States
 18.61.230.250:58567:The Netherlands
-3.21.247.154:48513:The Netherlands
-18.217.248.118:29291:The Netherlands
-54.198.140.56:39633:The Netherlands
-16.51.53.116:9480:The Netherlands
+54.198.140.56:39633:United States
 185.219.159.149:443:Latvia
-18.222.28.236:40919:The Netherlands
+18.222.28.236:40919:Germany
 35.233.232.48:443:United States
 64.31.39.227:443:Germany
 166.142.1.114:9443:United States
-15.152.38.117:31096:The Netherlands
 64.31.39.232:443:Germany
-170.80.111.178:443:Guatemala
 82.64.255.151:443:France
-51.17.99.135:4228:The Netherlands
-205.178.137.101:8447:United States
-43.216.197.62:47302:Germany
-16.51.5.77:26953:Iceland
-56.228.13.15:10878:The Netherlands
-13.233.172.115:39600:The Netherlands
+43.216.197.62:47302:The Netherlands
+16.51.5.77:26953:The Netherlands
 166.142.53.211:9443:United States
-13.239.253.213:9296:Germany
 217.145.69.109:443:India
-44.251.163.66:41084:The Netherlands
 103.146.158.174:443:Hong Kong
-13.245.161.189:5976:The Netherlands
+206.188.207.229:8443:United States
 150.136.153.231:443:United States
 162.141.78.80:8443:United States
 63.180.203.233:26164:The Netherlands
 166.139.93.205:9443:United States
-47.129.105.10:967:Germany
-18.170.45.5:6090:The Netherlands
-44.251.163.66:6930:The Netherlands
+47.129.105.10:967:The Netherlands
+44.251.163.66:6930:Germany
 91.107.167.248:2053:Germany
 8.210.172.171:443:Hong Kong
 128.84.46.176:443:United States
@@ -784,66 +729,38 @@
 208.115.248.183:443:Germany
 45.11.56.133:443:The Netherlands
 84.205.229.213:443:Greece
-35.183.29.62:8099:Germany
-43.216.197.62:53515:Germany
+43.216.197.62:53515:The Netherlands
 16.26.208.68:9991:The Netherlands
-63.180.203.233:13991:The Netherlands
-15.232.45.244:41685:The Netherlands
 103.7.139.158:8088:United States
 103.1.100.17:443:India
 151.115.54.133:443:Poland
 207.204.53.25:8447:United States
 166.143.240.79:9443:United States
-13.208.246.143:9080:The Netherlands
-69.161.222.207:8447:United States
 65.183.178.67:443:United States
 132.145.147.233:443:United States
 45.11.56.6:443:The Netherlands
 165.154.225.153:8443:Hong Kong
-3.21.156.147:27390:The Netherlands
 49.50.72.246:443:India
 45.220.173.35:443:South Africa
 102.217.69.75:10443:Egypt
 41.77.155.164:443:South Africa
 213.35.107.110:443:Singapore
-198.54.223.176:443:South Africa
-205.178.186.4:8443:United States
 95.31.224.175:443:Russia
-205.178.144.156:8447:United States
-205.178.186.176:8443:United States
-2.56.188.242:9443:United States
-13.215.184.250:26344:The Netherlands
-16.28.101.55:20298:The Netherlands
-205.178.136.158:8443:United States
-18.142.95.213:40677:The Netherlands
-205.178.144.230:8447:United States
-205.178.144.110:8443:United States
-205.178.137.246:8443:United States
+173.249.37.45:5006:France
 173.249.37.45:5051:France
-15.232.45.244:58742:The Netherlands
-18.224.94.46:52265:Germany
-18.157.159.247:11564:The Netherlands
 45.155.68.139:443:Seychelles
-51.17.99.135:19941:Germany
-52.214.92.206:37147:The Netherlands
+52.214.92.206:37147:Germany
 23.106.56.35:16927:United Kingdom
+206.188.207.81:8443:United States
 47.240.174.176:8999:Hong Kong
-34.229.190.39:4238:The Netherlands
-207.204.52.156:8447:United States
-206.188.205.103:8443:United States
 44.251.163.66:15419:The Netherlands
-51.17.99.135:57295:The Netherlands
-51.16.4.39:8118:The Netherlands
 18.61.230.250:15303:The Netherlands
-44.200.234.67:31054:Norway
 15.152.38.117:46950:The Netherlands
 66.175.217.189:6666:United States
 18.175.170.244:25716:The Netherlands
-18.175.170.244:52687:The Netherlands
-18.222.28.236:20633:The Netherlands
-18.163.182.106:2987:The Netherlands
+18.222.231.188:1975:The Netherlands
 43.136.120.141:7777:Hong Kong
-34.220.80.147:23917:The Netherlands
+34.220.80.147:23917:United States
 35.180.158.167:443:France
 35.180.99.60:443:France
 3.26.98.202:56716:The Netherlands
@@ -853,67 +770,37 @@
 15.224.204.175:443:France
 87.98.174.157:6103:France
 13.38.23.79:443:France
-3.26.98.202:10936:Romania
-13.208.246.143:4308:The Netherlands
 166.141.149.232:9443:United States
-44.200.234.67:46473:The Netherlands
-47.243.181.85:42536:Taiwan
-205.178.186.86:8447:United States
-15.232.45.244:1906:The Netherlands
-206.188.205.4:8443:United States
-206.188.206.205:8443:United States
+69.161.222.130:8443:United States
+122.165.125.30:4343:India
 23.236.66.34:9000:United States
 205.178.136.37:8447:United States
-34.229.190.39:52631:France
+34.229.190.39:52631:The Netherlands
 205.178.186.190:8443:United States
+69.161.222.112:8447:United States
 64.98.50.100:443:United States
-51.16.4.39:59495:The Netherlands
-16.51.53.116:49663:The Netherlands
-44.251.163.66:8999:The Netherlands
-16.176.232.186:8923:The Netherlands
-18.175.170.244:82:Poland
-18.217.248.118:17933:The Netherlands
-51.16.4.39:8103:The Netherlands
+56.112.92.32:26554:The Netherlands
+18.175.170.244:82:The Netherlands
+18.217.248.118:17933:Germany
 45.11.56.188:443:The Netherlands
 161.153.32.63:30000:United States
 45.11.56.162:443:The Netherlands
 18.222.28.236:2648:The Netherlands
+16.28.101.55:5138:The Netherlands
 181.126.49.38:443:Paraguay
 16.26.208.68:8689:The Netherlands
-51.85.44.162:5524:Germany
-15.223.187.219:8081:Germany
 47.129.105.10:29894:The Netherlands
-15.217.107.97:37818:The Netherlands
 217.192.241.88:443:Switzerland
-206.188.208.84:8443:United States
-205.178.136.99:8443:United States
 91.107.185.250:2053:Germany
-205.178.186.111:8443:United States
-205.178.186.232:8443:United States
-54.198.140.56:2571:Germany
-206.188.205.85:8447:United States
-3.26.98.202:22343:Romania
-18.217.248.118:38630:The Netherlands
-3.231.160.150:6553:The Netherlands
-13.245.161.189:15430:The Netherlands
-18.157.159.247:30000:Germany
-78.14.19.3:552:Germany
+54.198.140.56:2571:The Netherlands
+78.14.19.3:552:The Netherlands
 43.207.113.167:8896:The Netherlands
-40.192.70.191:25401:The Netherlands
-3.26.199.107:58657:The Netherlands
-3.21.247.154:1567:The Netherlands
 15.217.214.40:18374:The Netherlands
-3.26.199.107:39532:The Netherlands
 14.128.54.6:8443:Singapore
 18.166.56.240:8086:The Netherlands
-43.216.197.62:42647:Germany
-194.122.87.22:9443:Singapore
-194.122.87.215:9443:Ecuador
-16.174.124.173:10727:Germany
+43.216.197.62:42647:The Netherlands
 16.18.22.211:5952:The Netherlands
-18.163.182.106:55288:The Netherlands
 45.91.209.243:443:The Netherlands
 194.58.46.50:3128:Czechia
 43.198.78.37:28334:The Netherlands
-98.81.204.137:26948:The Netherlands
-51.17.99.135:649:The Netherlands
+98.81.204.137:26948:Norway
