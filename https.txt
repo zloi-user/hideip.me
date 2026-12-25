@@ -77,6 +77,7 @@
 52.142.253.29:443:The Netherlands
 94.246.130.82:443:Poland
 34.93.103.38:443:India
+130.52.199.50:443:United States
 93.115.26.111:443:Lithuania
 45.79.220.116:443:United States
 74.103.66.18:443:United States
@@ -84,7 +85,6 @@
 165.22.60.108:443:Singapore
 3.109.65.43:443:India
 213.241.124.228:443:Poland
-92.242.41.77:443:Russia
 129.151.38.112:443:Brazil
 93.63.43.131:443:Italy
 87.238.253.66:443:Denmark
@@ -94,6 +94,7 @@
 46.229.114.132:40000:Czechia
 45.9.61.18:443:Germany
 196.21.109.82:443:South Africa
+41.205.129.179:443:Namibia
 74.208.228.10:443:United States
 20.94.247.224:443:United States
 89.124.11.7:443:Lithuania
@@ -103,13 +104,11 @@
 51.15.135.81:443:France
 77.221.136.60:8443:Sweden
 15.235.104.62:443:Canada
-24.142.229.178:8090:United States
 198.100.153.39:443:Canada
 198.40.90.50:443:Germany
 210.89.42.108:443:India
 209.148.53.153:8090:United States
 15.235.104.61:443:Canada
-173.42.49.102:8090:United States
 35.89.254.112:443:United States
 194.15.211.132:10000:Italy
 66.153.187.90:8090:United States
@@ -118,7 +117,6 @@
 217.181.201.254:8090:France
 167.172.17.233:443:United States
 195.22.25.125:443:Portugal
-66.70.170.84:443:Canada
 184.188.139.2:8090:United States
 4.240.88.77:443:India
 24.225.10.211:443:United States
@@ -161,8 +159,8 @@
 158.173.154.5:9002:Germany
 103.251.94.10:443:India
 216.218.159.87:443:United States
+217.12.21.132:443:Spain
 38.28.193.1:443:United States
-82.98.66.111:443:Germany
 154.26.138.78:443:Singapore
 164.160.240.37:443:Ghana
 201.217.148.180:443:Uruguay
@@ -226,7 +224,6 @@
 152.70.50.62:443:The Netherlands
 52.66.121.218:443:India
 66.42.59.169:8888:Singapore
-162.191.139.40:8443:United States
 134.65.17.77:443:Brazil
 3.91.112.102:443:United States
 159.69.94.125:443:Germany
@@ -271,7 +268,6 @@
 178.248.73.58:443:Indonesia
 162.191.226.246:9443:United States
 5.2.73.112:443:The Netherlands
-45.154.87.148:1443:The Netherlands
 195.146.134.204:443:Slovakia
 82.66.235.221:443:France
 83.211.198.117:443:Italy
@@ -281,14 +277,13 @@
 47.81.15.95:8800:Thailand
 107.167.191.95:8443:Taiwan
 45.145.73.240:8443:United States
+84.237.50.68:8444:Russia
 4.172.245.121:443:Canada
 221.120.177.43:443:Hong Kong
 134.122.129.254:8443:Hong Kong
 49.51.180.61:8888:United States
 213.109.163.119:443:Germany
 107.91.88.78:8443:United States
-162.251.237.199:443:United States
-84.237.50.68:444:Russia
 89.188.125.42:443:Russia
 119.28.65.31:3128:Hong Kong
 23.106.56.19:7579:United Kingdom
@@ -298,6 +293,7 @@
 147.224.43.246:443:United States
 43.153.104.3:443:United States
 148.153.56.51:443:United States
+205.178.186.185:8443:United States
 123.108.164.103:443:South Korea
 20.244.49.196:443:India
 64.31.39.228:443:Germany
@@ -307,6 +303,7 @@
 3.224.225.34:443:United States
 208.66.248.70:443:Canada
 205.186.138.13:443:United States
+149.22.85.78:443:Greece
 63.181.33.254:443:Germany
 84.234.96.28:443:Romania
 84.234.98.120:443:Romania
@@ -318,7 +315,6 @@
 79.76.126.155:49666:Germany
 4.188.2.252:443:India
 172.184.160.15:8443:United States
-73.97.247.195:443:United States
 141.94.16.4:443:France
 199.247.9.224:443:France
 35.154.136.146:443:India
@@ -367,7 +363,6 @@
 35.179.34.132:443:United Kingdom
 47.149.9.211:443:United States
 88.198.122.50:8443:Germany
-50.184.176.222:8090:United States
 154.26.139.24:443:Singapore
 3.113.38.132:443:Japan
 129.146.163.237:8443:United States
@@ -382,6 +377,7 @@
 195.231.110.164:8448:Italy
 100.21.71.191:443:United States
 45.33.55.200:443:United States
+69.161.222.92:8443:United States
 64.31.39.248:443:Germany
 51.15.185.53:443:France
 51.15.24.45:443:The Netherlands
@@ -395,7 +391,6 @@
 103.146.158.174:443:Hong Kong
 43.207.113.167:5863:The Netherlands
 8.210.172.171:443:Hong Kong
-15.152.38.117:16651:Germany
 43.132.188.221:8443:United States
 204.168.146.56:443:Germany
 208.115.248.183:443:Germany
@@ -405,6 +400,7 @@
 45.11.56.6:443:The Netherlands
 165.154.225.153:8443:Hong Kong
 49.50.72.246:443:India
+200.52.72.14:443:Mexico
 45.220.173.35:443:South Africa
 41.77.155.164:443:South Africa
 198.54.223.176:443:South Africa
@@ -412,256 +408,180 @@
 43.216.197.62:15583:The Netherlands
 166.141.149.232:9443:United States
 213.214.134.50:443:Finland
+196.21.60.44:443:South Africa
 64.98.50.100:443:United States
+95.0.151.178:4343:Türkiye
 45.11.56.188:443:The Netherlands
 45.11.56.162:443:The Netherlands
-64.62.219.84:41059:United States
-65.49.14.154:30431:United States
-65.49.68.84:51719:United States
-65.49.68.84:25128:United States
-65.49.68.84:20671:United States
 65.49.14.154:49401:United States
-65.49.2.84:53973:United States
 65.49.2.84:20876:United States
 65.49.68.84:60998:United States
-64.62.219.84:12532:United States
 65.49.2.84:10092:United States
-65.49.2.84:30921:United States
-65.49.14.154:39449:United States
 65.49.14.154:10034:United States
-64.62.219.84:39673:United States
 64.62.219.84:58387:United States
-65.49.68.84:40652:United States
-65.49.68.84:26427:United States
-65.49.68.84:34921:United States
-65.49.14.154:56803:United States
+65.49.14.154:48031:United States
 65.49.14.154:62615:United States
-65.49.68.84:48976:United States
-65.49.14.154:23706:United States
+64.62.219.84:10030:United States
+65.49.14.154:41414:United States
+65.49.68.84:51439:United States
+65.49.68.84:26119:United States
 65.49.68.84:42475:United States
 65.49.2.84:10008:United States
 65.49.68.84:12673:United States
 64.62.219.84:33306:United States
-65.49.68.84:54987:United States
-64.62.219.84:11813:United States
+65.49.68.84:53965:United States
 65.49.2.84:18889:United States
 65.49.14.154:18160:United States
 64.62.219.84:12821:United States
 65.49.2.84:51879:United States
-65.49.68.84:62974:United States
 65.49.14.154:47363:United States
 65.49.14.154:58423:United States
-65.49.68.84:26248:United States
 65.49.2.84:55563:United States
-64.62.219.84:23259:United States
-65.49.2.84:57991:United States
-65.49.14.154:56636:United States
 65.49.68.84:13509:United States
-65.49.68.84:57089:United States
-65.49.68.84:60065:United States
 65.49.68.84:24835:United States
 64.62.219.84:42685:United States
-64.62.219.84:49659:United States
 65.49.68.84:29541:United States
 65.49.68.84:24645:United States
-65.49.2.84:13002:United States
-65.49.14.154:17786:United States
-65.49.68.84:44088:United States
-65.49.2.84:13072:United States
-65.49.2.84:42227:United States
+64.62.219.84:58706:United States
+64.62.219.84:19940:United States
+64.62.219.84:50763:United States
 65.49.68.84:55316:United States
-65.49.68.84:50211:United States
 65.49.2.84:51401:United States
 64.62.219.84:59518:United States
-65.49.14.154:58576:United States
-65.49.68.84:41491:United States
-64.62.219.84:57104:United States
-65.49.68.84:34213:United States
+65.49.68.84:37678:United States
+64.62.219.84:50357:United States
 65.49.2.84:34141:United States
 65.49.68.84:54837:United States
 65.49.68.84:21896:United States
+205.178.144.194:8447:United States
 65.49.2.84:47538:United States
-65.49.68.84:15273:United States
-65.49.68.84:27546:United States
-64.62.219.84:19352:United States
-64.62.219.84:44315:United States
-64.62.219.84:53604:United States
-65.49.68.84:42800:United States
-65.49.68.84:24979:United States
-65.49.2.84:57062:United States
-65.49.14.154:18218:United States
-65.49.68.84:44361:United States
+64.62.219.84:37779:United States
+64.62.219.84:41783:United States
+64.62.219.84:47829:United States
+65.49.2.84:59195:United States
 65.49.68.84:54367:United States
-65.49.68.84:50237:United States
-65.49.14.154:43741:United States
-65.49.2.84:54251:United States
+65.49.2.84:52715:United States
+65.49.2.84:31353:United States
+65.49.2.84:49223:United States
 65.49.2.84:17383:United States
-65.49.68.84:50651:United States
-64.62.219.84:50505:United States
-64.62.219.84:40763:United States
-65.49.2.84:35164:United States
-64.62.219.84:35365:United States
-64.62.219.84:50995:United States
-64.62.219.84:51209:United States
-65.49.14.154:31288:United States
-65.49.14.154:26181:United States
 65.49.68.84:21173:United States
 65.49.2.84:40333:United States
-65.49.2.84:31908:United States
-65.49.2.84:18683:United States
-65.49.2.84:24179:United States
+65.49.14.154:47454:United States
 65.49.68.84:54057:United States
 65.49.68.84:11743:United States
-65.49.68.84:30197:United States
-65.49.2.84:43089:United States
+65.49.68.84:10722:United States
 64.62.219.84:34662:United States
 65.49.68.84:53369:United States
+65.49.68.84:55355:United States
 65.49.68.84:58149:United States
-65.49.2.84:48511:United States
 65.49.14.154:53649:United States
+65.49.68.84:51287:United States
 65.49.2.84:20057:United States
 64.62.219.84:24728:United States
-64.62.219.84:21987:United States
-65.49.2.84:20027:United States
-65.49.2.84:38218:United States
-65.49.68.84:33281:United States
+65.49.68.84:27589:United States
 64.62.219.84:58749:United States
-64.62.219.84:54141:United States
 65.49.2.84:26949:United States
 65.49.14.154:17938:United States
-64.62.219.84:42913:United States
+64.62.219.84:38674:United States
 65.49.14.154:20956:United States
-65.49.2.84:38604:United States
 64.62.219.84:62731:United States
-65.49.2.84:58090:United States
-64.62.219.84:11213:United States
+64.62.219.84:35873:United States
+65.49.2.84:24940:United States
+65.49.68.84:14202:United States
+64.62.219.84:16075:United States
 64.62.219.84:52924:United States
 65.49.68.84:36966:United States
-65.49.2.84:50073:United States
 65.49.68.84:13518:United States
-64.62.219.84:27028:United States
-64.62.219.84:60136:United States
-65.49.68.84:60805:United States
+65.49.2.84:60639:United States
 65.49.68.84:52807:United States
+65.49.14.154:43061:United States
 64.62.219.84:19426:United States
 64.62.219.84:26637:United States
-65.49.2.84:29992:United States
 65.49.68.84:38843:United States
 65.49.68.84:29771:United States
-65.49.68.84:18727:United States
 65.49.14.154:34821:United States
 65.49.68.84:22170:United States
 65.49.14.154:57338:United States
 65.49.2.84:27358:United States
-65.49.68.84:47620:United States
 64.62.219.84:52202:United States
+65.49.2.84:46329:United States
+65.49.2.84:56171:United States
 65.49.2.84:15823:United States
-64.62.219.84:20570:United States
 65.49.2.84:63398:United States
-65.49.2.84:58629:United States
+64.62.219.84:28109:United States
+65.49.68.84:21499:United States
+65.49.2.84:52759:United States
+65.49.2.84:14089:United States
 65.49.68.84:24111:United States
 65.49.14.154:30315:United States
-65.49.68.84:32867:United States
-65.49.68.84:54259:United States
-65.49.2.84:20038:United States
-65.49.14.154:30783:United States
 65.49.2.84:48109:United States
-64.62.219.84:13922:United States
 65.49.14.154:37477:United States
 65.49.2.84:46387:United States
 65.49.14.154:15140:United States
-65.49.2.84:51340:United States
-64.62.219.84:47663:United States
+65.49.2.84:46875:United States
 64.62.219.84:14525:United States
 65.49.68.84:39012:United States
-64.62.219.84:53398:United States
-64.62.219.84:36179:United States
 65.49.68.84:59980:United States
 65.49.68.84:41041:United States
-65.49.2.84:59653:United States
-65.49.68.84:25286:United States
-65.49.2.84:59298:United States
-65.49.68.84:11263:United States
+65.49.14.154:14747:United States
+65.49.68.84:58343:United States
+65.49.14.154:39622:United States
 64.62.219.84:54486:United States
 64.62.219.84:19939:United States
-65.49.68.84:13311:United States
-64.62.219.84:48032:United States
-64.62.219.84:48227:United States
+65.49.14.154:22198:United States
+65.49.14.154:64413:United States
+65.49.2.84:41481:United States
 65.49.2.84:20019:United States
-65.49.68.84:45535:United States
-65.49.2.84:49637:United States
-65.49.2.84:39957:United States
 65.49.68.84:29024:United States
-64.62.219.84:45313:United States
-65.49.14.154:12898:United States
-65.49.2.84:53086:United States
-65.49.2.84:24896:United States
-65.49.14.154:32757:United States
+65.49.14.154:34287:United States
 65.49.2.84:38675:United States
+65.49.68.84:20011:United States
 64.62.219.84:58536:United States
-65.49.2.84:56337:United States
+65.49.14.154:10886:United States
 65.49.68.84:17513:United States
-64.62.219.84:51029:United States
 65.49.68.84:32914:United States
-65.49.14.154:59419:United States
-65.49.68.84:23631:United States
-65.49.68.84:49181:United States
+65.49.2.84:36856:United States
 65.49.68.84:23016:United States
 65.49.68.84:11009:United States
-65.49.2.84:47766:United States
+65.49.14.154:60888:United States
+65.49.2.84:56447:United States
 65.49.68.84:29079:United States
 65.49.14.154:31298:United States
-65.49.2.84:52743:United States
-64.62.219.84:55752:United States
+64.62.219.84:39501:United States
 64.62.219.84:47029:United States
-65.49.2.84:31434:United States
+65.49.68.84:21507:United States
+64.62.219.84:47586:United States
+64.62.219.84:16703:United States
 65.49.68.84:15952:United States
-65.49.68.84:40133:United States
+64.62.219.84:10938:United States
 65.49.2.84:54245:United States
-65.49.2.84:28424:United States
-65.49.68.84:27295:United States
 65.49.14.154:43814:United States
-64.62.219.84:53811:United States
-65.49.68.84:43975:United States
+64.62.219.84:10035:United States
 65.49.14.154:10962:United States
-65.49.68.84:43556:United States
+64.62.219.84:39224:United States
+64.62.219.84:31447:United States
 64.62.219.84:26305:United States
 64.62.219.84:10127:United States
+65.49.14.154:22423:United States
 65.49.68.84:40692:United States
-65.49.2.84:26042:United States
-64.62.219.84:44651:United States
-65.49.14.154:35339:United States
-65.49.68.84:50030:United States
-64.62.219.84:55575:United States
-65.49.68.84:48309:United States
+65.49.2.84:41767:United States
 64.62.219.84:25281:United States
 65.49.2.84:22974:United States
 65.49.68.84:21737:United States
-64.62.219.84:34303:United States
-65.49.68.84:49784:United States
+65.49.2.84:60245:United States
 64.62.219.84:60928:United States
-65.49.14.154:10994:United States
+65.49.2.84:45958:United States
 65.49.2.84:26305:United States
 65.49.2.84:53666:United States
-65.49.68.84:41161:United States
-65.49.2.84:57413:United States
+65.49.68.84:34657:United States
 65.49.2.84:29524:United States
 65.49.14.154:47285:United States
-65.49.68.84:29908:United States
 64.62.219.84:36825:United States
-65.49.2.84:34327:United States
-65.49.68.84:20019:United States
-65.49.14.154:26450:United States
-65.49.2.84:49732:United States
 64.62.219.84:56345:United States
-64.62.219.84:52320:United States
-65.49.2.84:57375:United States
-65.49.2.84:18105:United States
 65.49.14.154:63917:United States
-65.49.14.154:40919:United States
-64.62.219.84:48049:United States
+64.62.219.84:18997:United States
+65.49.2.84:31800:United States
 65.49.2.84:63636:United States
-64.62.219.84:38893:United States
 64.62.219.84:56874:United States
 65.49.14.154:49435:United States
 65.49.68.84:54035:United States
@@ -669,371 +589,272 @@
 65.49.14.154:58774:United States
 65.49.2.84:52251:United States
 65.49.68.84:38431:United States
-64.62.219.84:48190:United States
-65.49.14.154:13995:United States
-65.49.2.84:64096:United States
-64.62.219.84:57557:United States
+65.49.2.84:30984:United States
+64.62.219.84:35951:United States
+65.49.68.84:24855:United States
 65.49.14.154:25033:United States
 65.49.68.84:14572:United States
-65.49.14.154:33288:United States
-64.62.219.84:33079:United States
-65.49.14.154:23223:United States
+65.49.68.84:63959:United States
+65.49.14.154:63246:United States
 65.49.2.84:40351:United States
 65.49.14.154:59617:United States
+65.49.68.84:30048:United States
+65.49.2.84:35636:United States
 64.62.219.84:49195:United States
-65.49.68.84:27950:United States
 65.49.68.84:29107:United States
-65.49.2.84:59387:United States
 65.49.2.84:18833:United States
-65.49.14.154:14124:United States
-65.49.68.84:14102:United States
-65.49.14.154:18833:United States
-65.49.14.154:59429:United States
+65.49.68.84:27808:United States
+65.49.68.84:54561:United States
 65.49.14.154:22893:United States
+65.49.68.84:34765:United States
 65.49.14.154:37715:United States
 64.62.219.84:42399:United States
 64.62.219.84:23277:United States
-65.49.68.84:52431:United States
+64.62.219.84:10973:United States
 65.49.14.154:28552:United States
 64.62.219.84:10017:United States
 65.49.68.84:37569:United States
-64.62.219.84:25175:United States
-64.62.219.84:52241:United States
-65.49.68.84:56990:United States
-65.49.68.84:43529:United States
 65.49.14.154:20787:United States
-65.49.68.84:35349:United States
+65.49.68.84:59385:United States
+64.62.219.84:12586:United States
 65.49.68.84:53739:United States
-65.49.2.84:15181:United States
-65.49.2.84:54625:United States
 65.49.68.84:13105:United States
+65.49.68.84:35899:United States
+65.49.68.84:22893:United States
 65.49.14.154:55818:United States
-64.62.219.84:27424:United States
+65.49.14.154:59644:United States
 65.49.68.84:39661:United States
-65.49.68.84:39705:United States
-65.49.14.154:48342:United States
 65.49.2.84:29464:United States
-65.49.2.84:51989:United States
 64.62.219.84:37664:United States
-65.49.14.154:35188:United States
-65.49.14.154:32834:United States
-65.49.14.154:53205:United States
-65.49.14.154:14278:United States
-65.49.68.84:43298:United States
-64.62.219.84:45987:United States
-64.62.219.84:17754:United States
+65.49.68.84:34451:United States
+64.62.219.84:62343:United States
+64.62.219.84:32390:United States
+65.49.2.84:53852:United States
 65.49.14.154:19276:United States
-65.49.68.84:62259:United States
-65.49.68.84:12077:United States
 65.49.68.84:21368:United States
-64.62.219.84:42767:United States
+65.49.2.84:18811:United States
 64.62.219.84:10007:United States
 64.62.219.84:38723:United States
-64.62.219.84:47649:United States
 65.49.68.84:37519:United States
-65.49.68.84:17585:United States
+65.49.14.154:39769:United States
+65.49.2.84:60638:United States
 64.62.219.84:54821:United States
-65.49.68.84:11742:United States
 65.49.2.84:52527:United States
 65.49.68.84:59534:United States
-65.49.68.84:26499:United States
-65.49.14.154:62168:United States
-65.49.68.84:12027:United States
-64.62.219.84:35177:United States
-65.49.68.84:40211:United States
+64.62.219.84:56567:United States
 65.49.2.84:39335:United States
 65.49.2.84:28392:United States
-65.49.68.84:45719:United States
-65.49.14.154:25244:United States
+65.49.2.84:27750:United States
+64.62.219.84:20575:United States
 65.49.14.154:64129:United States
-64.62.219.84:48981:United States
-65.49.2.84:24265:United States
 65.49.2.84:41890:United States
-64.62.219.84:50810:United States
+64.62.219.84:27274:United States
 65.49.14.154:28695:United States
-65.49.68.84:38041:United States
-65.49.14.154:31878:United States
-65.49.68.84:56726:United States
+65.49.68.84:18889:United States
 64.62.219.84:51995:United States
+64.62.219.84:57465:United States
+65.49.14.154:46723:United States
 65.49.2.84:55555:United States
-65.49.14.154:12885:United States
-65.49.14.154:56202:United States
-65.49.2.84:10364:United States
 64.62.219.84:62714:United States
-65.49.14.154:41411:United States
-64.62.219.84:63496:United States
-65.49.2.84:46477:United States
-65.49.2.84:21941:United States
+65.49.68.84:36732:United States
 64.62.219.84:47497:United States
-65.49.14.154:13365:United States
+64.62.219.84:36100:United States
 65.49.14.154:19299:United States
-65.49.14.154:24622:United States
+65.49.2.84:13598:United States
 65.49.2.84:42974:United States
 65.49.2.84:38016:United States
+65.49.2.84:39155:United States
+65.49.68.84:41839:United States
+65.49.2.84:10016:United States
+65.49.14.154:19062:United States
 65.49.14.154:12435:United States
 64.62.219.84:42703:United States
-65.49.14.154:59055:United States
-64.62.219.84:10703:United States
-64.62.219.84:18092:United States
+65.49.14.154:50745:United States
 64.62.219.84:43923:United States
 64.62.219.84:58405:United States
-64.62.219.84:52942:United States
 65.49.2.84:22170:United States
-65.49.68.84:55446:United States
+65.49.68.84:42851:United States
 65.49.68.84:21924:United States
-64.62.219.84:52731:United States
-64.62.219.84:12128:United States
 65.49.14.154:34727:United States
+65.49.68.84:55763:United States
 64.62.219.84:61822:United States
 64.62.219.84:18473:United States
+65.49.68.84:39005:United States
 65.49.2.84:33039:United States
-65.49.14.154:26115:United States
-54.117.6.131:18059:The Netherlands
-64.62.219.84:51014:United States
-65.49.2.84:35850:United States
+65.49.68.84:61882:United States
 65.49.2.84:20202:United States
-64.62.219.84:42915:United States
-64.62.219.84:10329:United States
-65.49.2.84:49776:United States
-65.49.14.154:24876:United States
-205.178.144.208:8447:United States
-65.49.14.154:16251:United States
-65.49.14.154:19224:United States
+65.49.14.154:17116:United States
+64.62.219.84:63952:United States
 64.62.219.84:48240:United States
 65.49.14.154:20641:United States
 65.49.68.84:47733:United States
-65.49.2.84:59498:United States
 65.49.2.84:51412:United States
 212.83.154.60:443:France
 198.2.219.31:443:United States
-65.49.68.84:41730:United States
 65.49.2.84:62807:United States
-65.49.2.84:21872:United States
-65.49.2.84:10925:United States
+65.49.2.84:59826:United States
+65.49.2.84:13533:United States
+65.49.14.154:31433:United States
 64.62.219.84:16121:United States
 65.49.2.84:64617:United States
-65.49.2.84:48139:United States
-65.49.68.84:38537:United States
+65.49.14.154:26122:United States
+65.49.68.84:19026:United States
 64.62.219.84:10416:United States
 65.49.68.84:44142:United States
-65.49.68.84:11719:United States
+65.49.14.154:33162:United States
 64.62.219.84:11766:United States
-64.62.219.84:25124:United States
 65.49.68.84:19415:United States
 64.62.219.84:30029:United States
-65.49.2.84:34981:United States
+65.49.2.84:26496:United States
 65.49.68.84:62538:United States
 65.49.68.84:61078:United States
 108.137.124.195:23165:The Netherlands
 65.49.2.84:27910:United States
 65.49.2.84:63957:United States
-65.49.2.84:64661:United States
 65.49.14.154:16882:United States
 65.49.14.154:54098:United States
-65.49.68.84:34907:United States
 65.49.2.84:24707:United States
-65.49.68.84:52243:United States
-65.49.14.154:21344:United States
-65.49.68.84:52643:United States
-65.49.68.84:20285:United States
 65.49.68.84:46830:United States
 65.49.14.154:40935:United States
 65.49.68.84:57941:United States
-65.49.2.84:44582:United States
 65.49.14.154:17680:United States
-65.49.14.154:51595:United States
-65.49.14.154:26528:United States
 65.49.2.84:51211:United States
 65.49.2.84:21363:United States
-65.49.2.84:27918:United States
-64.62.219.84:47450:United States
-65.49.68.84:64105:United States
+65.49.14.154:30370:United States
 212.86.127.44:443:The Netherlands
-65.49.68.84:17340:United States
-65.49.14.154:25495:United States
-64.62.219.84:51198:United States
-64.62.219.84:14977:United States
+65.49.68.84:48262:United States
+65.49.2.84:25526:United States
 65.49.14.154:33971:United States
 65.49.2.84:55827:United States
-64.62.219.84:43248:United States
-64.62.219.84:57012:United States
+65.49.68.84:15870:United States
+64.62.219.84:16927:United States
 65.49.2.84:14243:United States
-65.49.68.84:29689:United States
-65.49.14.154:44243:United States
-65.49.2.84:14122:United States
+65.49.2.84:33088:United States
+65.49.2.84:39906:United States
 65.49.2.84:25174:United States
+65.49.2.84:44748:United States
 65.49.14.154:59280:United States
 65.49.68.84:50868:United States
 64.62.219.84:46168:United States
 65.49.14.154:52835:United States
 65.49.2.84:60069:United States
-65.49.2.84:53885:United States
+65.49.68.84:11128:United States
+65.49.14.154:62472:United States
 65.49.68.84:58075:United States
 65.49.68.84:15381:United States
-65.49.68.84:60812:United States
+65.49.2.84:44092:United States
 65.49.14.154:59512:United States
-64.62.219.84:25212:United States
-65.49.2.84:54799:United States
-65.49.14.154:64656:United States
-65.49.68.84:13708:United States
-65.49.14.154:53823:United States
-65.49.14.154:31296:United States
+65.49.68.84:17174:United States
 65.49.14.154:18488:United States
 65.49.2.84:55088:United States
 65.49.68.84:23024:United States
-65.49.2.84:61033:United States
 65.49.14.154:20354:United States
 65.49.2.84:20366:United States
 64.62.219.84:46046:United States
-64.62.219.84:25567:United States
-65.49.2.84:63563:United States
-65.49.2.84:52156:United States
-65.49.2.84:39403:United States
-65.49.2.84:49568:United States
 65.49.68.84:37312:United States
-65.49.14.154:48470:United States
-64.62.219.84:32282:United States
 13.203.208.22:35776:Sweden
-65.49.68.84:32902:United States
 64.62.219.84:40064:United States
 65.49.2.84:22537:United States
 65.49.14.154:10539:United States
-65.49.68.84:36235:United States
 65.49.2.84:60406:United States
 65.49.2.84:33431:United States
-65.49.68.84:35794:United States
-65.49.68.84:32442:United States
+65.49.68.84:43759:United States
 65.49.14.154:58106:United States
 65.49.68.84:26183:United States
 64.62.219.84:49067:United States
 65.49.14.154:46821:United States
-65.49.14.154:55432:United States
-65.49.68.84:17362:United States
 65.49.2.84:63800:United States
-64.62.219.84:27162:United States
-64.62.219.84:36271:United States
+65.49.2.84:51798:United States
 64.62.219.84:52415:United States
 65.49.68.84:37857:United States
-65.49.68.84:64135:United States
+65.49.2.84:14058:United States
 64.62.219.84:51653:United States
-64.62.219.84:20990:United States
-65.49.14.154:17302:United States
 65.49.2.84:29583:United States
-65.49.2.84:50146:United States
+64.62.219.84:42338:United States
 65.49.2.84:40269:United States
-65.49.68.84:54261:United States
-35.183.78.223:53714:United States
-65.49.14.154:55976:United States
+35.183.78.223:53714:United Kingdom
 65.49.2.84:29134:United States
-65.49.14.154:16665:United States
-65.49.2.84:58805:United States
-64.62.219.84:27157:United States
+65.49.2.84:46582:United States
 65.49.14.154:39807:United States
-64.62.219.84:30435:United States
-65.49.2.84:29484:United States
-65.49.14.154:15924:United States
 64.62.219.84:53461:United States
-65.49.14.154:26660:United States
-65.49.14.154:15522:United States
-65.49.68.84:40172:United States
 65.49.14.154:55300:United States
-65.49.68.84:57652:United States
-64.62.219.84:38922:United States
+64.62.219.84:30963:United States
 64.62.219.84:62484:United States
-65.49.2.84:41857:United States
+65.49.68.84:34998:United States
 64.62.219.84:34985:United States
-65.49.2.84:58752:United States
+65.49.2.84:61165:United States
+65.49.14.154:10821:United States
 65.49.14.154:39261:United States
 65.49.68.84:14319:United States
 65.49.2.84:34567:United States
-65.49.14.154:18236:United States
 64.62.219.84:64710:United States
-65.49.14.154:19717:United States
-64.62.219.84:64129:United States
-65.49.68.84:26830:United States
+65.49.68.84:59469:United States
+65.49.68.84:45365:United States
+205.178.144.171:8443:United States
+185.68.191.63:443:Italy
 65.49.2.84:38320:United States
 44.200.234.67:12918:The Netherlands
-64.62.219.84:51961:United States
+65.49.68.84:20796:United States
 64.62.219.84:25146:United States
-65.49.2.84:53727:United States
-65.49.68.84:22611:United States
-64.62.219.84:15411:United States
-65.49.14.154:18850:United States
+65.49.14.154:44496:United States
 65.49.68.84:41870:United States
 64.62.219.84:44783:United States
 64.62.219.84:63969:United States
-65.49.14.154:61444:United States
-64.62.219.84:57661:United States
-65.49.14.154:61162:United States
 65.49.68.84:36424:United States
 65.49.2.84:62074:United States
 65.49.14.154:33794:United States
-65.49.14.154:22440:United States
-65.49.68.84:30244:United States
-65.49.14.154:49013:United States
+65.49.2.84:27281:United States
 64.62.219.84:42075:United States
-205.178.137.238:8447:United States
-65.49.14.154:35113:United States
-65.49.14.154:42785:United States
+65.49.14.154:39906:United States
+64.62.219.84:35812:United States
+65.49.68.84:61992:United States
 65.49.68.84:38975:United States
 65.49.68.84:53542:United States
 65.49.14.154:37476:United States
-64.62.219.84:53363:United States
-65.49.14.154:38094:United States
-65.49.68.84:27161:United States
+64.62.219.84:60734:United States
+65.49.14.154:22600:United States
+65.49.68.84:52627:United States
+65.49.68.84:41042:United States
 65.49.68.84:62914:United States
-64.62.219.84:19700:United States
-65.49.68.84:52039:United States
+64.62.219.84:27664:United States
+64.62.219.84:20786:United States
 65.49.68.84:32271:United States
 65.49.68.84:58622:United States
-65.49.68.84:59267:United States
 65.49.68.84:61094:United States
-65.49.68.84:32416:United States
+65.49.2.84:56359:United States
 65.49.14.154:32841:United States
+65.49.14.154:58212:United States
 64.62.219.84:34061:United States
-65.49.2.84:50789:United States
 65.49.14.154:10240:United States
-65.49.14.154:20489:United States
 65.49.14.154:20100:United States
-65.49.14.154:23348:United States
-44.200.234.67:48812:The Netherlands
 64.62.219.84:54983:United States
-64.62.219.84:11692:United States
-65.49.68.84:15180:United States
+64.62.219.84:33004:United States
 64.62.219.84:40716:United States
-64.62.219.84:57670:United States
-64.62.219.84:29620:United States
 64.62.219.84:57737:United States
 65.49.14.154:57073:United States
-65.49.2.84:46848:United States
-65.49.14.154:62924:United States
 65.49.2.84:12674:United States
-64.62.219.84:55109:United States
-65.49.14.154:49493:United States
+65.49.68.84:31059:United States
+65.49.68.84:27788:United States
 65.49.68.84:45186:United States
-64.62.219.84:50318:United States
-64.62.219.84:33594:United States
-65.49.2.84:26315:United States
-3.96.141.200:496:The Netherlands
+65.49.14.154:18584:United States
+65.49.14.154:56946:United States
 3.71.3.237:443:Germany
 65.49.2.84:16444:United States
-65.49.2.84:22448:United States
-64.62.219.84:62269:United States
-65.49.68.84:30189:United States
-64.62.219.84:38426:United States
+65.49.2.84:28432:United States
+65.49.14.154:30318:United States
+65.49.2.84:32055:United States
 65.49.14.154:51801:United States
-65.49.2.84:28743:United States
 65.49.2.84:26672:United States
+65.49.14.154:25652:United States
 65.49.68.84:33848:United States
 65.49.68.84:53988:United States
-64.62.219.84:26451:United States
-65.49.2.84:34646:United States
+65.49.2.84:38426:United States
+65.49.2.84:58375:United States
 65.49.14.154:17699:United States
-65.49.2.84:60376:United States
-13.245.161.189:38643:The Netherlands
-65.49.2.84:44673:United States
-65.49.14.154:31793:United States
+64.62.219.84:59848:United States
 64.62.219.84:43459:United States
+65.49.68.84:41708:United States
+193.136.58.86:443:Portugal
 212.86.126.192:443:The Netherlands
 16.54.243.103:443:Canada
 212.86.118.62:443:Ukraine
@@ -1071,21 +892,18 @@
 154.26.139.14:443:Singapore
 64.83.34.31:8443:Japan
 212.86.118.74:443:Ukraine
+65.49.14.178:443:United States
 72.52.87.198:443:United States
 64.62.219.84:47860:United States
 65.49.14.154:56762:United States
-64.62.219.84:42471:United States
 65.49.2.84:13061:United States
-69.161.222.228:8447:United States
 65.49.2.84:44060:United States
 91.107.170.163:2053:Germany
 43.204.105.176:443:India
 65.49.2.84:13190:United States
 195.154.247.91:443:France
 65.49.2.84:21450:United States
-65.49.2.84:16400:United States
 64.31.39.227:443:Germany
-65.49.2.84:25367:United States
 65.49.14.154:40286:United States
 72.52.87.198:40861:United States
 72.52.87.198:51815:United States
@@ -1120,7 +938,6 @@
 72.52.87.198:36316:United States
 72.52.87.198:44546:United States
 72.52.87.198:58035:United States
-64.62.219.84:20367:United States
 72.52.87.198:22293:United States
 72.52.87.198:45358:United States
 72.52.87.198:56688:United States
@@ -1145,6 +962,7 @@
 72.52.87.198:25568:United States
 72.52.87.198:20718:United States
 72.52.87.198:34011:United States
+72.52.87.198:45234:United States
 72.52.87.198:46935:United States
 72.52.87.198:12066:United States
 72.52.87.198:56379:United States
@@ -1161,7 +979,6 @@
 72.52.87.198:19105:United States
 72.52.87.198:20466:United States
 72.52.87.198:30002:United States
-65.49.2.84:30985:United States
 72.52.87.198:23198:United States
 72.52.87.198:39399:United States
 72.52.87.198:40774:United States
@@ -1171,6 +988,7 @@
 72.52.87.198:60609:United States
 72.52.87.198:16271:United States
 72.52.87.198:25562:United States
+72.52.87.198:35300:United States
 72.52.87.198:45079:United States
 72.52.87.198:55777:United States
 72.52.87.198:57208:United States
@@ -1180,33 +998,33 @@
 72.52.87.198:24594:United States
 65.49.68.84:58222:United States
 72.52.87.198:15113:United States
-65.49.68.84:11555:United States
 18.195.97.118:443:Germany
 3.122.204.156:443:Germany
 64.62.219.84:41028:United States
+64.62.219.84:60147:United States
 72.52.87.198:54322:United States
+65.49.68.84:46964:United States
 72.52.87.198:39758:United States
 72.52.87.198:15761:United States
 72.52.87.198:39811:United States
 18.199.162.204:443:Germany
 65.49.2.84:20482:United States
-65.49.68.84:59540:United States
 23.236.66.34:9000:United States
-65.49.68.84:21446:United States
 3.68.96.84:443:Germany
-51.85.44.162:2828:The Netherlands
+51.85.44.162:2828:Germany
 3.79.105.130:443:Germany
 72.52.87.198:11080:United States
-65.49.68.84:46071:United States
 72.52.87.198:53144:United States
 72.52.87.198:15138:United States
 72.52.87.198:26062:United States
+72.52.87.198:31815:United States
 72.52.87.198:38043:United States
 72.52.87.198:43123:United States
 72.52.87.198:49171:United States
 72.52.87.198:61017:United States
 72.52.87.198:13393:United States
 72.52.87.198:19556:United States
+72.52.87.198:20836:United States
 72.52.87.198:30776:United States
 72.52.87.198:32924:United States
 72.52.87.198:42776:United States
@@ -1220,6 +1038,7 @@
 72.52.87.198:46395:United States
 72.52.87.198:47827:United States
 72.52.87.198:57664:United States
+64.62.219.84:11376:United States
 72.52.87.198:11795:United States
 72.52.87.198:13406:United States
 72.52.87.198:23150:United States
@@ -1265,7 +1084,6 @@
 72.52.87.198:17002:United States
 72.52.87.198:28524:United States
 72.52.87.198:38824:United States
-72.52.87.198:48465:United States
 72.52.87.198:60026:United States
 72.52.87.198:27829:United States
 72.52.87.198:50792:United States
@@ -1309,6 +1127,7 @@
 72.52.87.198:42272:United States
 72.52.87.198:45011:United States
 72.52.87.198:53997:United States
+72.52.87.198:56759:United States
 72.52.87.198:11821:United States
 72.52.87.198:14675:United States
 72.52.87.198:23795:United States
@@ -1353,9 +1172,9 @@
 72.52.87.198:36207:United States
 72.52.87.198:45850:United States
 72.52.87.198:47054:United States
-69.161.222.94:8443:United States
 72.52.87.198:56777:United States
 72.52.87.198:58413:United States
+69.161.223.36:8443:United States
 72.52.87.198:14102:United States
 72.52.87.198:16304:United States
 72.52.87.198:25696:United States
@@ -1372,7 +1191,6 @@
 72.52.87.198:40036:United States
 72.52.87.198:42302:United States
 72.52.87.198:64180:United States
-72.52.87.198:10934:United States
 72.52.87.198:12867:United States
 72.52.87.198:24931:United States
 72.52.87.198:34372:United States
@@ -1436,7 +1254,6 @@
 72.52.87.198:51949:United States
 72.52.87.198:52676:United States
 72.52.87.198:62370:United States
-64.62.219.84:31748:United States
 72.52.87.198:17983:United States
 72.52.87.198:19992:United States
 72.52.87.198:29849:United States
@@ -1444,6 +1261,7 @@
 72.52.87.198:41810:United States
 72.52.87.198:43852:United States
 72.52.87.198:54714:United States
+72.52.87.198:64497:United States
 72.52.87.198:11012:United States
 72.52.87.198:22875:United States
 72.52.87.198:25034:United States
@@ -1622,7 +1440,6 @@
 72.52.87.198:25327:United States
 72.52.87.198:34780:United States
 72.52.87.198:35007:United States
-205.178.136.175:8447:United States
 72.52.87.198:44439:United States
 72.52.87.198:46509:United States
 72.52.87.198:56003:United States
@@ -1679,7 +1496,6 @@
 72.52.87.198:62996:United States
 72.52.87.198:12451:United States
 77.90.188.176:443:Poland
-207.204.52.156:8447:United States
 195.160.220.127:443:The Netherlands
 77.90.188.185:443:Poland
 65.49.2.84:20643:United States
@@ -1765,7 +1581,6 @@
 65.49.14.178:38464:United States
 72.52.87.198:20202:United States
 72.52.87.198:61804:United States
-65.49.14.154:46509:United States
 72.52.87.198:56383:United States
 65.49.14.178:57387:United States
 72.52.87.198:57763:United States
@@ -1787,7 +1602,6 @@
 65.49.14.178:50001:United States
 72.52.87.198:50373:United States
 65.49.14.178:51736:United States
-65.49.14.154:34763:United States
 72.52.87.198:60042:United States
 65.49.14.178:60672:United States
 65.49.14.178:62404:United States
@@ -1798,6 +1612,7 @@
 72.52.87.198:27740:United States
 65.49.14.178:28486:United States
 72.52.87.198:29566:United States
+65.49.14.178:30174:United States
 72.52.87.198:38481:United States
 65.49.14.178:38869:United States
 65.49.14.178:39460:United States
@@ -1941,6 +1756,7 @@
 65.49.14.178:62831:United States
 72.52.87.198:62946:United States
 65.49.14.178:45970:United States
+72.52.87.198:10808:United States
 65.49.14.178:37878:United States
 72.52.87.198:10724:United States
 65.49.14.178:11865:United States
@@ -1950,7 +1766,6 @@
 65.49.14.178:29610:United States
 72.52.87.198:29721:United States
 65.49.14.178:19881:United States
-65.49.2.84:31587:United States
 72.52.87.198:33031:United States
 65.49.14.178:34138:United States
 65.49.14.178:40802:United States
@@ -1971,6 +1786,7 @@
 72.52.87.198:48364:United States
 65.49.14.178:39025:United States
 72.52.87.198:39038:United States
+205.178.136.38:8447:United States
 65.49.14.178:42866:United States
 72.52.87.198:43356:United States
 65.49.14.178:53317:United States
@@ -2009,7 +1825,6 @@
 65.49.14.178:51873:United States
 72.52.87.198:56725:United States
 72.52.87.198:48703:United States
-65.49.14.178:30427:United States
 72.52.87.198:30427:United States
 72.52.87.198:49349:United States
 65.49.14.178:56777:United States
@@ -2021,11 +1836,13 @@
 65.49.14.178:11516:United States
 72.52.87.198:31433:United States
 72.52.87.198:53714:United States
+205.178.144.160:8447:United States
 65.49.14.178:11062:United States
 65.49.14.178:17002:United States
 72.52.87.198:10926:United States
 72.52.87.198:26569:United States
 65.49.14.178:10926:United States
+18.157.159.247:3270:The Netherlands
 72.52.87.198:32777:United States
 65.49.14.178:14102:United States
 72.52.87.198:46717:United States
@@ -2048,7 +1865,6 @@
 65.49.14.178:24640:United States
 72.52.87.198:24640:United States
 72.52.87.198:34159:United States
-65.49.14.154:39846:United States
 72.52.87.198:39483:United States
 65.49.14.178:39537:United States
 72.52.87.198:50129:United States
@@ -2067,7 +1883,6 @@
 65.49.14.178:51209:United States
 72.52.87.198:14020:United States
 65.49.14.178:14079:United States
-72.52.87.198:23568:United States
 65.49.14.178:23627:United States
 65.49.14.178:34078:United States
 72.52.87.198:39593:United States
@@ -2098,7 +1913,6 @@
 65.49.14.178:21158:United States
 72.52.87.198:32187:United States
 65.49.14.178:44506:United States
-72.52.87.198:42906:United States
 65.49.14.178:42960:United States
 72.52.87.198:53500:United States
 65.49.14.178:53554:United States
@@ -2181,6 +1995,7 @@
 72.52.87.198:64673:United States
 72.52.87.198:23101:United States
 65.49.14.178:11450:United States
+65.49.14.178:20633:United States
 72.52.87.198:22657:United States
 65.49.14.178:22732:United States
 72.52.87.198:32041:United States
@@ -2226,6 +2041,7 @@
 72.52.87.198:43257:United States
 72.52.87.198:44743:United States
 65.49.14.178:44817:United States
+206.188.204.145:8443:United States
 65.49.14.178:53759:United States
 72.52.87.198:53810:United States
 72.52.87.198:55749:United States
@@ -2286,6 +2102,7 @@
 72.52.87.198:17422:United States
 72.52.87.198:26785:United States
 72.52.87.198:28876:United States
+65.49.14.178:29016:United States
 72.52.87.198:38068:United States
 72.52.87.198:40149:United States
 65.49.14.178:40286:United States
@@ -2301,7 +2118,6 @@
 72.52.87.198:38674:United States
 65.49.14.178:38810:United States
 72.52.87.198:42456:United States
-72.52.87.198:47690:United States
 65.49.14.178:52017:United States
 72.52.87.198:58031:United States
 65.49.14.178:58166:United States
@@ -2349,7 +2165,6 @@
 65.49.14.178:35583:United States
 72.52.87.198:44579:United States
 65.49.14.178:46717:United States
-65.49.14.178:12241:United States
 65.49.14.178:56434:United States
 72.52.87.198:56503:United States
 72.52.87.198:56904:United States
@@ -2548,7 +2363,6 @@
 72.52.87.198:44093:United States
 65.49.14.178:44388:United States
 65.49.14.178:52559:United States
-72.52.87.198:52620:United States
 72.52.87.198:54209:United States
 65.49.14.178:54502:United States
 65.49.14.178:62676:United States
@@ -2562,7 +2376,6 @@
 72.52.87.198:21391:United States
 65.49.14.178:21556:United States
 72.52.87.198:29540:United States
-65.49.14.178:29550:United States
 65.49.14.178:30728:United States
 65.49.14.178:39625:United States
 72.52.87.198:39654:United States
@@ -2593,7 +2406,6 @@
 65.49.14.178:19852:United States
 72.52.87.198:30665:United States
 65.49.14.178:30838:United States
-72.52.87.198:39809:United States
 65.49.14.178:39847:United States
 72.52.87.198:41448:United States
 65.49.14.178:41461:United States
@@ -2629,6 +2441,7 @@
 72.52.87.198:37881:United States
 65.49.14.178:37891:United States
 72.52.87.198:40492:United States
+65.49.14.178:40505:United States
 72.52.87.198:49238:United States
 65.49.14.178:49249:United States
 72.52.87.198:51866:United States
@@ -2681,6 +2494,7 @@
 72.52.87.198:31566:United States
 72.52.87.198:14228:United States
 72.52.87.198:43271:United States
+72.52.87.198:40815:United States
 72.52.87.198:40465:United States
 65.49.14.178:40555:United States
 65.49.14.178:42922:United States
@@ -2731,7 +2545,6 @@
 72.52.87.198:25238:United States
 65.49.14.178:25278:United States
 72.52.87.198:34429:United States
-65.49.14.178:34456:United States
 72.52.87.198:37027:United States
 72.52.87.198:20147:United States
 65.49.14.178:45922:United States
@@ -2838,6 +2651,7 @@
 72.52.87.198:30572:United States
 72.52.87.198:33465:United States
 65.49.14.178:41189:United States
+72.52.87.198:44568:United States
 65.49.14.178:44634:United States
 65.49.14.178:52472:United States
 72.52.87.198:52918:United States
@@ -2845,7 +2659,6 @@
 65.49.14.178:55943:United States
 72.52.87.198:63312:United States
 65.49.14.178:63411:United States
-40.192.70.191:7887:The Netherlands
 72.52.87.198:11846:United States
 65.49.14.178:11912:United States
 65.49.14.178:19700:United States
@@ -2885,6 +2698,7 @@
 65.49.14.178:14650:United States
 72.52.87.198:14649:United States
 65.49.14.178:20954:United States
+72.52.87.198:21115:United States
 65.49.14.178:27523:United States
 72.52.87.198:27531:United States
 65.49.14.178:55149:United States
@@ -2896,6 +2710,7 @@
 72.52.87.198:43371:United States
 72.52.87.198:51406:United States
 65.49.14.178:51426:United States
+65.49.14.178:61914:United States
 72.52.87.198:62038:United States
 65.49.14.178:63803:United States
 72.52.87.198:63805:United States
@@ -2945,7 +2760,6 @@
 72.52.87.198:41073:United States
 65.49.14.178:41108:United States
 65.49.14.178:49156:United States
-18.222.28.236:50870:The Netherlands
 65.49.14.178:51032:United States
 72.52.87.198:60280:United States
 72.52.87.198:14462:United States
@@ -3056,7 +2870,6 @@
 65.49.14.178:40791:United States
 72.52.87.198:40821:United States
 72.52.87.198:43089:United States
-69.161.222.51:8443:United States
 65.49.14.178:52597:United States
 65.49.14.178:54586:United States
 65.49.14.178:10000:United States
@@ -3133,6 +2946,7 @@
 65.49.14.178:14622:United States
 72.52.87.198:25981:United States
 65.49.14.178:26400:United States
+69.161.223.26:8447:United States
 72.52.87.198:36856:United States
 65.49.14.178:37277:United States
 72.52.87.198:47848:United States
@@ -3179,7 +2993,6 @@
 65.49.14.178:55790:United States
 65.49.14.178:18432:United States
 72.52.87.198:13229:United States
-65.49.14.178:13652:United States
 72.52.87.198:25392:United States
 65.49.14.178:25814:United States
 65.49.14.178:37972:United States
@@ -3217,10 +3030,9 @@
 65.49.14.178:24197:United States
 72.60.31.91:8443:United States
 35.183.29.62:12052:The Netherlands
-56.112.93.245:24064:Germany
+56.112.93.245:24064:The Netherlands
 18.144.86.139:24080:The Netherlands
 13.239.253.213:24065:The Netherlands
-65.49.2.84:36269:United States
 65.49.14.178:27272:United States
 65.49.14.178:21551:United States
 65.49.14.178:50692:United States
@@ -3256,7 +3068,6 @@
 65.49.14.178:13769:United States
 65.49.14.178:58726:United States
 65.49.14.178:62304:United States
-72.52.87.198:15077:United States
 72.52.87.198:13540:United States
 72.52.87.198:51378:United States
 72.52.87.198:23803:United States
@@ -3284,7 +3095,6 @@
 65.49.14.178:39477:United States
 65.49.14.178:27571:United States
 72.52.87.198:15766:United States
-65.49.14.178:17304:United States
 72.52.87.198:27567:United States
 72.52.87.198:29061:United States
 65.49.14.178:29098:United States
@@ -3309,7 +3119,7 @@
 72.52.87.198:19149:United States
 65.49.14.178:19219:United States
 72.52.87.198:20599:United States
-3.21.247.154:20806:Canada
+65.49.14.178:20806:United States
 65.49.14.178:32531:United States
 72.52.87.198:30832:United States
 65.49.14.178:30901:United States
@@ -3357,7 +3167,6 @@
 65.49.14.178:36583:United States
 72.52.87.198:62928:United States
 72.52.87.198:64509:United States
-205.178.144.130:8443:United States
 72.52.87.198:10922:United States
 65.49.14.178:10963:United States
 72.52.87.198:41158:United States
@@ -3371,14 +3180,12 @@
 72.52.87.198:20539:United States
 72.52.87.198:21926:United States
 65.49.14.178:21967:United States
-65.49.14.178:38446:United States
 72.52.87.198:62711:United States
 72.52.87.198:38025:United States
 72.52.87.198:44025:United States
 72.52.87.198:31886:United States
 72.52.87.198:34038:United States
 65.49.14.178:34079:United States
-65.49.68.84:43646:United States
 72.52.87.198:45612:United States
 65.49.14.178:45655:United States
 72.52.87.198:55101:United States
@@ -3389,8 +3196,7 @@
 65.49.14.178:11439:United States
 72.52.87.198:56449:United States
 13.245.161.189:8087:The Netherlands
-206.188.209.179:8447:United States
-205.178.144.129:8443:United States
+69.161.222.234:8443:United States
 15.224.13.109:443:France
 35.159.119.141:443:Germany
 72.52.87.198:36257:United States
@@ -3420,7 +3226,6 @@
 65.49.14.178:25367:United States
 72.52.87.198:25436:United States
 18.222.231.188:19203:The Netherlands
-51.16.4.39:16927:The Netherlands
 65.49.14.178:27199:United States
 72.52.87.198:27356:United States
 72.52.87.198:59723:United States
@@ -3466,6 +3271,7 @@
 72.52.87.198:17420:United States
 65.49.14.178:26387:United States
 65.49.14.178:53163:United States
+65.49.14.178:28159:United States
 72.52.87.198:28320:United States
 72.52.87.198:40532:United States
 72.52.87.198:37242:United States
@@ -3525,7 +3331,6 @@
 72.52.87.198:44481:United States
 72.52.87.198:53516:United States
 65.49.14.178:53521:United States
-65.49.14.178:54628:United States
 65.49.14.178:63885:United States
 72.52.87.198:63899:United States
 65.49.14.178:10527:United States
@@ -3537,9 +3342,9 @@
 65.49.14.178:26491:United States
 65.49.14.178:56014:United States
 65.49.14.178:55648:United States
-18.222.28.236:17440:The Netherlands
 72.52.87.198:31434:United States
 65.49.14.178:31509:United States
+69.161.223.201:8447:United States
 15.224.18.170:443:France
 65.49.14.178:33733:United States
 72.52.87.198:33806:United States
@@ -3556,6 +3361,7 @@
 65.49.14.178:57033:United States
 65.49.14.178:11923:United States
 72.52.87.198:11969:United States
+65.49.14.178:14050:United States
 65.49.14.178:23407:United States
 72.52.87.198:23480:United States
 65.49.14.178:49581:United States
@@ -3584,7 +3390,6 @@
 72.52.87.198:24181:United States
 65.49.14.178:26490:United States
 72.52.87.198:26621:United States
-65.49.14.154:19941:United States
 65.49.14.178:37544:United States
 72.52.87.198:37678:United States
 65.49.14.178:30855:United States
@@ -3662,6 +3467,7 @@
 65.49.14.178:55895:United States
 65.49.14.178:56977:United States
 65.49.14.178:13176:United States
+65.49.14.178:56868:United States
 65.49.14.178:39850:United States
 65.49.14.178:45290:United States
 69.161.222.163:8443:United States
@@ -3716,7 +3522,6 @@
 65.49.14.178:30425:United States
 72.52.87.198:30442:United States
 72.52.87.198:39668:United States
-13.245.161.189:41980:The Netherlands
 65.49.14.178:41997:United States
 65.49.14.178:33638:United States
 65.49.14.178:51407:United States
@@ -3746,12 +3551,11 @@
 65.49.14.178:54224:United States
 65.49.14.178:56191:United States
 72.52.87.198:56207:United States
-72.52.87.198:11150:United States
 65.49.14.178:11173:United States
 65.49.14.178:13463:United States
 72.52.87.198:13479:United States
 72.52.87.198:22750:United States
-108.137.124.195:22754:Germany
+108.137.124.195:22754:The Netherlands
 65.49.14.178:25091:United States
 65.49.14.178:34554:United States
 65.49.14.178:10833:United States
@@ -3786,7 +3590,6 @@
 72.52.87.198:46243:United States
 72.52.87.198:49514:United States
 65.49.14.178:49797:United States
-65.49.14.178:57815:United States
 72.52.87.198:60686:United States
 65.49.14.178:60962:United States
 65.49.14.178:14204:United States
@@ -3905,7 +3708,6 @@
 65.49.14.178:57529:United States
 65.49.14.178:24094:United States
 72.52.87.198:28339:United States
-206.188.209.189:8447:United States
 72.52.87.198:22582:United States
 65.49.14.178:22626:United States
 72.52.87.198:34354:United States
@@ -3937,7 +3739,6 @@
 65.49.14.178:35471:United States
 72.52.87.198:35431:United States
 65.49.14.178:35448:United States
-205.178.144.240:8447:United States
 65.49.14.178:32971:United States
 65.49.14.178:37502:United States
 72.52.87.198:41850:United States
@@ -3981,7 +3782,7 @@
 72.52.87.198:56717:United States
 65.49.14.178:57626:United States
 72.52.87.198:60507:United States
-18.144.86.139:57853:Germany
+18.144.86.139:57853:Hungary
 72.52.87.198:13370:United States
 65.49.14.178:14120:United States
 72.52.87.198:16990:United States
@@ -4002,6 +3803,7 @@
 65.49.14.178:46699:United States
 65.49.14.178:48491:United States
 72.52.87.198:48492:United States
+72.52.87.198:57108:United States
 65.49.14.178:58004:United States
 65.49.14.178:59763:United States
 72.52.87.198:59764:United States
@@ -4059,6 +3861,7 @@
 72.52.87.198:11069:United States
 65.49.14.178:14695:United States
 72.52.87.198:14702:United States
+65.49.14.178:17452:United States
 72.52.87.198:17453:United States
 72.52.87.198:26146:United States
 65.49.14.178:26595:United States
@@ -4074,6 +3877,7 @@
 65.49.14.178:48538:United States
 98.94.14.234:50733:The Netherlands
 65.49.14.178:51271:United States
+72.52.87.198:51272:United States
 65.49.14.178:60193:United States
 72.52.87.198:60224:United States
 72.52.87.198:61056:United States
@@ -4090,6 +3894,7 @@
 72.52.87.198:40135:United States
 65.49.14.178:40174:United States
 65.49.14.178:49869:United States
+72.52.87.198:49876:United States
 72.52.87.198:51636:United States
 72.52.87.198:61004:United States
 65.49.14.178:61017:United States
@@ -4101,11 +3906,8 @@
 72.52.87.198:16532:United States
 72.52.87.198:34190:United States
 65.49.14.178:13441:United States
-18.222.231.188:18580:The Netherlands
 72.52.87.198:18565:United States
-40.192.70.191:18573:The Netherlands
 72.52.87.198:20892:United States
-40.192.70.191:20878:The Netherlands
 65.49.14.178:30298:United States
 72.52.87.198:30331:United States
 72.52.87.198:31659:United States
@@ -4140,11 +3942,11 @@
 65.49.14.178:64324:United States
 72.52.87.198:10535:United States
 65.49.14.178:10592:United States
+65.49.14.178:12898:United States
 65.49.14.178:22259:United States
 72.52.87.198:22266:United States
 72.52.87.198:23998:United States
 65.49.14.178:33416:United States
-205.178.136.58:8447:United States
 72.52.87.198:35708:United States
 65.49.14.178:35754:United States
 65.49.14.178:45323:United States
@@ -4168,6 +3970,7 @@
 72.52.87.198:45810:United States
 65.49.14.178:46076:United States
 65.49.14.178:46428:United States
+205.178.144.190:8443:United States
 65.49.14.178:55512:United States
 72.52.87.198:57236:United States
 72.52.87.198:62883:United States
@@ -4207,7 +4010,6 @@
 72.52.87.198:62069:United States
 72.52.87.198:49809:United States
 65.49.14.178:49899:United States
-35.43.85.195:51094:The Netherlands
 65.49.14.178:58993:United States
 72.52.87.198:60241:United States
 65.49.14.178:60335:United States
@@ -4215,11 +4017,11 @@
 13.209.65.136:44634:The Netherlands
 65.49.14.178:11527:United States
 65.49.14.178:25565:United States
-51.16.4.39:8689:The Netherlands
 65.49.14.178:55416:United States
 65.49.14.178:18855:United States
 72.52.87.198:13226:United States
 72.52.87.198:27593:United States
+72.52.87.198:30547:United States
 72.52.87.198:46163:United States
 65.49.14.178:37026:United States
 65.49.14.178:28987:United States
@@ -4234,6 +4036,7 @@
 65.49.14.178:58591:United States
 65.49.14.178:34287:United States
 65.49.14.178:58108:United States
+72.52.87.198:54748:United States
 65.49.14.178:21319:United States
 72.52.87.198:10261:United States
 72.52.87.198:21822:United States
@@ -4261,19 +4064,18 @@
 72.52.87.198:55551:United States
 65.49.14.178:58470:United States
 72.52.87.198:50460:United States
+206.188.207.239:8443:United States
 72.52.87.198:60511:United States
 65.49.14.178:60518:United States
 65.49.14.178:32259:United States
 65.49.14.178:16032:United States
 72.52.87.198:17998:United States
 65.49.14.178:18005:United States
-205.178.186.33:8443:United States
 72.52.87.198:24524:United States
 65.49.14.178:27473:United States
 65.49.14.178:29563:United States
 72.52.87.198:36195:United States
 65.49.14.178:39214:United States
-18.217.248.118:40539:The Netherlands
 72.52.87.198:41358:United States
 65.49.14.178:41366:United States
 72.52.87.198:48064:United States
@@ -4336,7 +4138,6 @@
 65.49.14.178:42495:United States
 72.52.87.198:44602:United States
 65.49.14.178:44609:United States
-3.26.199.107:45999:The Netherlands
 72.52.87.198:51163:United States
 65.49.14.178:54193:United States
 72.52.87.198:55853:United States
@@ -4420,7 +4221,6 @@
 72.52.87.198:40686:United States
 65.49.14.178:42825:United States
 72.52.87.198:48510:United States
-65.49.68.84:50533:United States
 72.52.87.198:53093:United States
 72.52.87.198:60853:United States
 65.49.14.178:36116:United States
@@ -4457,3 +4257,22 @@
 13.203.226.116:46838:Sweden
 65.49.14.178:49190:United States
 72.52.87.198:49215:United States
+65.49.14.178:58869:United States
+72.52.87.198:58894:United States
+65.49.14.178:25695:United States
+72.52.87.198:42187:United States
+72.52.87.198:22435:United States
+72.52.87.198:13214:United States
+65.49.14.178:13404:United States
+72.52.87.198:15396:United States
+65.49.14.178:17674:United States
+72.52.87.198:25170:United States
+65.49.14.178:25231:United States
+72.52.87.198:26804:United States
+65.49.14.178:29063:United States
+72.52.87.198:18285:United States
+72.52.87.198:45036:United States
+72.52.87.198:45689:United States
+72.52.87.198:43141:United States
+72.52.87.198:36840:United States
+72.52.87.198:39022:United States
